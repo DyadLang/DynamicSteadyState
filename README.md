@@ -16,6 +16,16 @@ Doing sizing and operation off one model is the point of the demo.
 
 <img src="./assets/icon_three_zone_building.gif" width="420" alt="The ThreeZoneBuilding icon animated over the DiurnalOperation solution: zone temperatures climbing from the 12 °C cold start toward the 21 °C setpoint"/>
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/DynamicSteadyState.git
+cd DynamicSteadyState
+```
+
 ## Getting Started
 
 Use Dyad 3.6 (Julia 1.13.4). The editor is pinned to the validation channel
@@ -23,7 +33,7 @@ Use Dyad 3.6 (Julia 1.13.4). The editor is pinned to the validation channel
 for analysis coverage and results (the [Dyad 3.5 report](docs/upgrade-3.5-validation.md)
 is kept as a record).
 
-Download this folder to your machine and open it in VS Code with the [Dyad
+Open the cloned folder in VS Code with the [Dyad
 extension](https://help.juliahub.com/dyad/dev/getting_started/).
 
 ## Models
